@@ -2,5 +2,7 @@
 
 My name is Thomas and I've been studying various areas of information technology over the last few years and have had some experience working as a computer technician at a small computer repair store about 10 years ago. I've experimented with computers throughout my entire childhood. Between the time I've stopped working at the computer store and the time I rekindled my interest in IT in 2019, I worked in a couple jobs that were un-related to IT. Despite my experience repairing desktops and laptops at a small store, I realized that there was still a significant gap in my skill sets. I set my sights toward attaining the CompTIA A+ and Network+ certifications, which has provided me with a better understanding and visibility into the types of technologies being used in enterprise IT environments. I concentrated on learning as much as I can about the IT world around me such as the devices that interconnect the countless number of networks around the world. I've been learning about the security mechanisms that protect these networks and the devices within these networks. It's been a long journey so far, but there will always be more to learn as the Internet continues to evolve as newer protocols are developed and deployed.
 
-_This is a test link:_
+***
+I'm still in the progress of figuring out how this platform works, so this Wiki might contain miscellaneous items for testing purposes.
+_This is a test link:_<br/>
 [Page-2](https://github.com/tlarson91119/portfolio/wiki/Page-2)
